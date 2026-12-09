@@ -1,0 +1,4725 @@
+/* =========================================================
+
+   GOOGLE FONT
+
+========================================================= */
+
+
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+
+
+
+
+/* =========================================================
+
+   RESET
+
+========================================================= */
+
+
+
+*{
+
+
+
+    margin:0;
+
+
+
+    padding:0;
+
+
+
+    box-sizing:border-box;
+
+
+
+    font-family:"Poppins",sans-serif;
+
+
+
+}
+
+
+
+
+
+html,
+
+body,
+
+#root{
+
+
+
+    width:100%;
+
+
+
+    height:100%;
+
+
+
+}
+
+
+
+
+
+body{
+
+
+
+    overflow:hidden;
+
+
+
+    background:#050816;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   MAIN PAGE
+
+========================================================= */
+
+
+
+.mindcare-page{
+
+
+
+    inset:0;
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    overflow:hidden;
+
+
+
+    background:
+
+
+
+    radial-gradient(
+
+
+
+        circle at 10% 15%,
+
+
+
+        rgba(79,139,255,.25),
+
+
+
+        transparent 30%
+
+
+
+    ),
+
+
+
+    radial-gradient(
+
+
+
+        circle at 90% 80%,
+
+
+
+        rgba(124,58,237,.25),
+
+
+
+        transparent 30%
+
+
+
+    ),
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #040814,
+
+
+
+        #091325,
+
+
+
+        #0b1631
+
+
+
+    );
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   FLOATING GLOW
+
+========================================================= */
+
+
+
+.mindcare-page::before{
+
+
+
+    content:"";
+
+
+
+    position:absolute;
+
+
+
+    width:420px;
+
+
+
+    height:420px;
+
+
+
+    border-radius:50%;
+
+
+
+    background:#2563eb;
+
+
+
+    opacity:.15;
+
+
+
+    filter:blur(130px);
+
+
+
+    top:-180px;
+
+
+
+    left:-120px;
+
+
+
+    animation:floatOne 15s ease-in-out infinite;
+
+
+
+}
+
+
+
+
+
+@keyframes floatOne{
+
+
+
+    50%{
+
+
+
+        transform:translate(80px,70px);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+@keyframes floatTwo{
+
+
+
+    50%{
+
+
+
+        transform:translate(-80px,-60px);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   TOP BAR
+
+========================================================= */
+
+
+
+.mindcare-topbar{
+
+
+
+    position:relative;
+
+
+
+    z-index:5;
+
+
+
+    height:90px;
+
+
+
+    padding:0 35px;
+
+
+
+    display:flex;
+
+
+
+    justify-content:space-between;
+
+
+
+    align-items:center;
+
+
+
+    background:rgba(255,255,255,.05);
+
+
+
+    backdrop-filter:blur(25px);
+
+
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   BRAND
+
+========================================================= */
+
+
+
+.mindcare-brand{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:18px;
+
+
+
+}
+
+
+
+
+
+.mindcare-logo{
+
+
+
+    width:68px;
+
+
+
+    height:68px;
+
+
+
+    border-radius:22px;
+
+
+
+    display:flex;
+
+
+
+    justify-content:center;
+
+
+
+    align-items:center;
+
+
+
+    font-size:32px;
+
+
+
+    color:white;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #3b82f6,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    box-shadow:
+
+
+
+    0 15px 45px rgba(59,130,246,.45);
+
+
+
+}
+
+
+
+
+
+.mindcare-brand h2{
+
+
+
+    color:white;
+
+
+
+    font-size:28px;
+
+
+
+    font-weight:700;
+
+
+
+}
+
+
+
+
+
+.mindcare-brand p{
+
+
+
+    color:#cbd5e1;
+
+
+
+    margin-top:4px;
+
+
+
+    font-size:14px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   PROFILE
+
+========================================================= */
+
+
+
+.mindcare-header-right{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+}
+
+
+
+
+
+.mindcare-profile{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:15px;
+
+
+
+    padding:10px 20px;
+
+
+
+    border-radius:20px;
+
+
+
+    background:rgba(255,255,255,.05);
+
+
+
+    border:1px solid rgba(255,255,255,.05);
+
+
+
+}
+
+
+
+
+
+.mindcare-avatar{
+
+
+
+    width:55px;
+
+
+
+    height:55px;
+
+
+
+    border-radius:50%;
+
+
+
+    display:flex;
+
+
+
+    justify-content:center;
+
+
+
+    align-items:center;
+
+
+
+    color:white;
+
+
+
+    font-weight:bold;
+
+
+
+    font-size:20px;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #3b82f6,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+}
+
+
+
+
+
+.mindcare-profile h4{
+
+
+
+    color:white;
+
+
+
+    font-size:17px;
+
+
+
+}
+
+
+
+
+
+.mindcare-profile span{
+
+
+
+    color:#cbd5e1;
+
+
+
+    font-size:13px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   LAYOUT
+
+========================================================= */
+
+
+
+.mindcare-layout{
+
+
+
+    flex:1;
+
+
+
+    display:flex;
+
+
+
+    gap:20px;
+
+
+
+    padding:20px;
+
+
+
+    overflow:hidden;
+
+
+
+    min-height:0;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   SIDEBAR
+
+========================================================= */
+
+
+
+.mindcare-sidebar{
+
+
+
+    width:300px;
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    gap:18px;
+
+
+
+    overflow:hidden;
+
+
+
+    padding-right:5px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   GLASS CARD
+
+========================================================= */
+
+
+
+.mindcare-card{
+
+
+
+    position:relative;
+
+
+
+    overflow:hidden;
+
+
+
+    padding:24px;
+
+
+
+    border-radius:28px;
+
+
+
+    background:rgba(255,255,255,.06);
+
+
+
+    border:1px solid rgba(255,255,255,.08);
+
+
+
+    backdrop-filter:blur(20px);
+
+
+
+    color:white;
+
+
+
+    transition:.4s;
+
+
+
+}
+
+
+
+
+
+.mindcare-card::before{
+
+
+
+    content:"";
+
+
+
+    position:absolute;
+
+
+
+    top:-120%;
+
+
+
+    left:-40%;
+
+
+
+    width:80px;
+
+
+
+    height:320%;
+
+
+
+    transform:rotate(25deg);
+
+
+
+    background:rgba(255,255,255,.12);
+
+
+
+    transition:.8s;
+
+
+
+}
+
+
+
+
+
+.mindcare-card:hover::before{
+
+
+
+    left:150%;
+
+
+
+}
+
+
+
+
+
+.mindcare-card:hover{
+
+
+
+    transform:translateY(-8px);
+
+
+
+    border-color:#3b82f6;
+
+
+
+    box-shadow:
+
+
+
+    0 20px 45px rgba(59,130,246,.20);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   REMOVE HOVER EXPANSION FROM SIDEBAR
+
+========================================================= */
+
+
+
+.mindcare-sidebar .mindcare-card{
+
+
+
+    transition:none;
+
+
+
+}
+
+
+
+
+
+.mindcare-sidebar .mindcare-card:hover{
+
+
+
+    transform:none;
+
+
+
+    border-color:rgba(255,255,255,.08);
+
+
+
+    box-shadow:none;
+
+
+
+}
+
+
+
+
+
+.mindcare-sidebar .mindcare-card:hover::before{
+
+
+
+    left:-40%;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   CARD CONTENT
+
+========================================================= */
+
+
+
+.mindcare-card h1{
+
+
+
+    font-size:30px;
+
+
+
+    margin:18px 0;
+
+
+
+}
+
+
+
+
+
+.mindcare-card h3{
+
+
+
+    font-size:20px;
+
+
+
+    margin-bottom:15px;
+
+
+
+}
+
+
+
+
+
+.mindcare-card p{
+
+
+
+    color:#dbeafe;
+
+
+
+    line-height:1.8;
+
+
+
+}
+
+
+
+
+
+.mindcare-card ul{
+
+
+
+    list-style:none;
+
+
+
+}
+
+
+
+
+
+.mindcare-card li{
+
+
+
+    color:#dbeafe;
+
+
+
+    margin:14px 0;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   SCORE
+
+========================================================= */
+
+
+
+.mindcare-score-circle{
+
+
+
+    width:130px;
+
+
+
+    height:130px;
+
+
+
+    margin:25px auto;
+
+
+
+    border-radius:50%;
+
+
+
+    display:flex;
+
+
+
+    justify-content:center;
+
+
+
+    align-items:center;
+
+
+
+    font-size:28px;
+
+
+
+    font-weight:700;
+
+
+
+    color:white;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    animation:scoreGlow 5s infinite;
+
+
+
+}
+
+
+
+
+
+@keyframes scoreGlow{
+
+
+
+    50%{
+
+
+
+        box-shadow:
+
+
+
+        0 0 35px rgba(59,130,246,.55);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   CHAT AREA
+
+========================================================= */
+
+
+
+.mindcare-chat-area{
+
+
+
+    flex:1;
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    min-width:0;
+
+
+
+    min-height:0;
+
+
+
+    overflow:hidden;
+
+
+
+    border-radius:28px;
+
+
+
+    background:rgba(255,255,255,.06);
+
+
+
+    backdrop-filter:blur(20px);
+
+
+
+    border:1px solid rgba(255,255,255,.08);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   PREMIUM CHAT HEADER
+
+========================================================= */
+
+
+
+.mindcare-chat-header{
+
+
+
+    height:90px;
+
+
+
+    flex-shrink:0;
+
+
+
+    display:flex;
+
+
+
+    justify-content:space-between;
+
+
+
+    align-items:center;
+
+
+
+    padding:0 30px;
+
+
+
+    background:rgba(255,255,255,.05);
+
+
+
+    backdrop-filter:blur(20px);
+
+
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+
+
+    position:relative;
+
+
+
+    overflow:hidden;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   ANIMATED GLOW
+
+========================================================= */
+
+
+
+.mindcare-chat-header::before{
+
+
+
+    content:"";
+
+
+
+    position:absolute;
+
+
+
+    width:280px;
+
+
+
+    height:280px;
+
+
+
+    border-radius:50%;
+
+
+
+    background:rgba(37,99,235,.18);
+
+
+
+    filter:blur(90px);
+
+
+
+    top:-150px;
+
+
+
+    left:-120px;
+
+
+
+    animation:headerGlow 10s infinite alternate;
+
+
+
+}
+
+
+
+
+
+.mindcare-chat-header::after{
+
+
+
+    content:"";
+
+
+
+    position:absolute;
+
+
+
+    width:260px;
+
+
+
+    height:260px;
+
+
+
+    border-radius:50%;
+
+
+
+    background:rgba(124,58,237,.15);
+
+
+
+    filter:blur(100px);
+
+
+
+    right:-120px;
+
+
+
+    bottom:-150px;
+
+
+
+    animation:headerGlow2 12s infinite alternate;
+
+
+
+}
+
+
+
+
+
+@keyframes headerGlow{
+
+
+
+    from{
+
+
+
+        transform:translateX(0);
+
+
+
+    }
+
+
+
+    to{
+
+
+
+        transform:translateX(70px);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+@keyframes headerGlow2{
+
+
+
+    from{
+
+
+
+        transform:translateX(0);
+
+
+
+    }
+
+
+
+    to{
+
+
+
+        transform:translateX(-70px);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   KEEP HEADER CONTENT ABOVE GLOW
+
+========================================================= */
+
+
+
+.mindcare-chat-header > *{
+
+
+
+    position:relative;
+
+
+
+    z-index:2;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   CHAT TITLE
+
+========================================================= */
+
+
+
+.chat-title-section{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:15px;
+
+
+
+}
+
+
+
+
+
+.mindcare-chat-header h2{
+
+
+
+    color:#fff;
+
+
+
+    font-size:28px;
+
+
+
+    font-weight:700;
+
+
+
+    letter-spacing:.5px;
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:10px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   AI STATUS ICON
+
+========================================================= */
+
+
+
+.ai-status-icon{
+
+
+
+    width:58px;
+
+
+
+    height:58px;
+
+
+
+    display:flex;
+
+
+
+    justify-content:center;
+
+
+
+    align-items:center;
+
+
+
+    border-radius:20px;
+
+
+
+    font-size:28px;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    box-shadow:
+
+
+
+    0 0 25px rgba(59,130,246,.45);
+
+
+
+    animation:aiIconGlow 4s infinite;
+
+
+
+}
+
+
+
+
+
+@keyframes aiIconGlow{
+
+
+
+    50%{
+
+
+
+        box-shadow:
+
+
+
+        0 0 40px rgba(124,58,237,.65);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   ONLINE STATUS
+
+========================================================= */
+
+
+
+.mindcare-online{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:15px;
+
+
+
+    color:#fff;
+
+
+
+}
+
+
+
+
+
+.mindcare-online::before{
+
+
+
+    content:"";
+
+
+
+    width:10px;
+
+
+
+    height:10px;
+
+
+
+    border-radius:50%;
+
+
+
+    background:
+
+
+
+    radial-gradient(
+
+
+
+        circle,
+
+
+
+        #54ff9b,
+
+
+
+        #22c55e
+
+
+
+    );
+
+
+
+    animation:neonAI 2s infinite;
+
+
+
+}
+
+
+
+
+
+@keyframes neonAI{
+
+
+
+    0%{
+
+
+
+        transform:scale(1);
+
+
+
+        box-shadow:
+
+
+
+        0 0 10px #22c55e,
+
+
+
+        0 0 20px #22c55e,
+
+
+
+        0 0 40px rgba(34,197,94,.6);
+
+
+
+    }
+
+
+
+    50%{
+
+
+
+        transform:scale(1.25);
+
+
+
+        box-shadow:
+
+
+
+        0 0 18px #22c55e,
+
+
+
+        0 0 35px #22c55e,
+
+
+
+        0 0 55px rgba(34,197,94,.9);
+
+
+
+    }
+
+
+
+    100%{
+
+
+
+        transform:scale(1);
+
+
+
+        box-shadow:
+
+
+
+        0 0 10px #22c55e,
+
+
+
+        0 0 20px #22c55e,
+
+
+
+        0 0 40px rgba(34,197,94,.6);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   CHAT HEADER ACTIONS
+
+========================================================= */
+
+
+
+.chat-header-actions{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    justify-content:flex-end;
+
+
+
+    position:relative;
+
+
+
+    z-index:5;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   NEW SESSION BUTTON
+
+========================================================= */
+
+
+
+.mindcare-new-chat{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    justify-content:center;
+
+
+
+    gap:10px;
+
+
+
+    padding:13px 24px;
+
+
+
+    border:none;
+
+
+
+    border-radius:40px;
+
+
+
+    cursor:pointer;
+
+
+
+    color:#fff;
+
+
+
+    font-size:15px;
+
+
+
+    font-weight:600;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    box-shadow:
+
+
+
+    0 10px 25px rgba(37,99,235,.35);
+
+
+
+    transition:.35s;
+
+
+
+}
+
+
+
+
+
+.mindcare-new-chat::before{
+
+
+
+    content:"➕";
+
+
+
+    font-size:16px;
+
+
+
+}
+
+
+
+
+
+.mindcare-new-chat:hover{
+
+
+
+    transform:translateY(-3px);
+
+
+
+    box-shadow:
+
+
+
+    0 18px 35px rgba(37,99,235,.45);
+
+
+
+}
+
+
+
+
+
+.mindcare-new-chat:active{
+
+
+
+    transform:scale(.95);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   HIDE OLD SIDEBAR NEW SESSION BUTTON
+
+========================================================= */
+
+
+
+.mindcare-sidebar > .mindcare-new-chat{
+
+
+
+    display:none;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   SUGGESTIONS
+
+========================================================= */
+
+
+
+.mindcare-suggestions{
+
+
+
+    flex-shrink:0;
+
+
+
+    display:flex;
+
+
+
+    gap:12px;
+
+
+
+    padding:15px 20px;
+
+
+
+    overflow-x:auto;
+
+
+
+}
+
+
+
+
+
+.mindcare-suggestions::-webkit-scrollbar{
+
+
+
+    display:none;
+
+
+
+}
+
+
+
+
+
+.mindcare-suggestion{
+
+
+
+    border:none;
+
+
+
+    cursor:pointer;
+
+
+
+    white-space:nowrap;
+
+
+
+    color:white;
+
+
+
+    padding:12px 20px;
+
+
+
+    border-radius:25px;
+
+
+
+    background:rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+
+}
+
+
+
+
+
+.mindcare-suggestion:hover{
+
+
+
+    background:#2563eb;
+
+
+
+    transform:translateY(-3px);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   MESSAGE AREA
+
+========================================================= */
+
+
+
+.mindcare-messages{
+
+
+
+    flex:1;
+
+
+
+    overflow-y:auto;
+
+
+
+    overflow-x:hidden;
+
+
+
+    padding:20px;
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    gap:18px;
+
+
+
+    min-height:0;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   CUSTOM MESSAGE SCROLLBAR
+
+========================================================= */
+
+
+
+.mindcare-messages::-webkit-scrollbar{
+
+
+
+    width:8px;
+
+
+
+}
+
+
+
+
+
+.mindcare-messages::-webkit-scrollbar-thumb{
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        180deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    border-radius:20px;
+
+
+
+}
+
+
+
+
+
+.mindcare-messages::-webkit-scrollbar-track{
+
+
+
+    background:rgba(255,255,255,.03);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   SESSION HISTORY SCROLLING
+
+========================================================= */
+
+
+
+.conversation-card{
+
+
+
+    flex:1;
+
+
+
+    min-height:0;
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    overflow:hidden;
+
+
+
+}
+
+
+
+
+
+.session-heading{
+
+
+
+    flex-shrink:0;
+
+
+
+}
+
+
+
+
+
+.conversation-list{
+
+
+
+    flex:1;
+
+
+
+    min-height:0;
+
+
+
+    overflow-y:auto;
+
+
+
+    overflow-x:hidden;
+
+
+
+    padding-right:5px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   SESSION HISTORY SCROLLBAR
+
+========================================================= */
+
+
+
+.conversation-list::-webkit-scrollbar{
+
+
+
+    width:7px;
+
+
+
+}
+
+
+
+
+
+.conversation-list::-webkit-scrollbar-thumb{
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        180deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    border-radius:20px;
+
+
+
+}
+
+
+
+
+
+.conversation-list::-webkit-scrollbar-track{
+
+
+
+    background:transparent;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   CONVERSATION ITEM
+
+========================================================= */
+
+
+
+.conversation-item{
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:12px;
+
+
+
+    padding:14px;
+
+
+
+    margin-bottom:10px;
+
+
+
+    border-radius:18px;
+
+
+
+    cursor:pointer;
+
+
+
+    background:rgba(255,255,255,.04);
+
+
+
+    border:1px solid transparent;
+
+
+
+    transition:.3s;
+
+
+
+}
+
+
+
+
+
+.conversation-item:hover{
+
+
+
+    background:rgba(59,130,246,.15);
+
+
+
+    border-color:rgba(59,130,246,.45);
+
+
+
+    transform:translateX(4px);
+
+
+
+}
+
+
+
+
+
+.conversation-item.active{
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        rgba(37,99,235,.35),
+
+
+
+        rgba(124,58,237,.35)
+
+
+
+    );
+
+
+
+    border-color:#3b82f6;
+
+
+
+    box-shadow:
+
+
+
+    0 8px 25px rgba(37,99,246,.20);
+
+
+
+}
+
+
+
+
+
+.conversation-icon{
+
+
+
+    width:38px;
+
+
+
+    height:38px;
+
+
+
+    flex-shrink:0;
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    justify-content:center;
+
+
+
+    border-radius:12px;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+}
+
+
+
+
+
+.conversation-info{
+
+
+
+    flex:1;
+
+
+
+    min-width:0;
+
+
+
+}
+
+
+
+
+
+.conversation-info p{
+
+
+
+    color:white;
+
+
+
+    font-size:13px;
+
+
+
+    white-space:nowrap;
+
+
+
+    overflow:hidden;
+
+
+
+    text-overflow:ellipsis;
+
+
+
+}
+
+
+
+
+
+.conversation-info span{
+
+
+
+    color:#94a3b8;
+
+
+
+    font-size:11px;
+
+
+
+}
+
+
+
+
+
+.delete-conversation{
+
+
+
+    border:none;
+
+
+
+    background:transparent;
+
+
+
+    cursor:pointer;
+
+
+
+    font-size:16px;
+
+
+
+    opacity:.6;
+
+
+
+    transition:.3s;
+
+
+
+}
+
+
+
+
+
+.delete-conversation:hover{
+
+
+
+    opacity:1;
+
+
+
+    transform:scale(1.2);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   MESSAGE ROW
+
+========================================================= */
+
+
+
+.mindcare-ai-row,
+
+.mindcare-user-row{
+
+
+
+    display:flex;
+
+
+
+    align-items:flex-end;
+
+
+
+    gap:15px;
+
+
+
+}
+
+
+
+
+
+.mindcare-user-row{
+
+
+
+    justify-content:flex-end;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   CHAT AVATAR
+
+========================================================= */
+
+
+
+.mindcare-chat-avatar{
+
+
+
+    width:52px;
+
+
+
+    height:52px;
+
+
+
+    border-radius:50%;
+
+
+
+    display:flex;
+
+
+
+    justify-content:center;
+
+
+
+    align-items:center;
+
+
+
+    font-size:24px;
+
+
+
+    flex-shrink:0;
+
+
+
+    color:white;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    box-shadow:
+
+
+
+    0 0 18px rgba(37,99,235,.45);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   MESSAGE BUBBLE
+
+========================================================= */
+
+
+
+.mindcare-ai-message,
+
+.mindcare-user-message{
+
+
+
+    max-width:70%;
+
+
+
+    padding:18px 22px;
+
+
+
+    border-radius:22px;
+
+
+
+    animation:messageAppear .4s ease;
+
+
+
+}
+
+
+
+
+
+.mindcare-ai-message{
+
+
+
+    background:rgba(255,255,255,.08);
+
+
+
+    color:white;
+
+
+
+    border:1px solid rgba(255,255,255,.08);
+
+
+
+}
+
+
+
+
+
+.mindcare-user-message{
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    color:white;
+
+
+
+}
+
+
+
+
+
+.mindcare-ai-message:hover,
+
+.mindcare-user-message:hover{
+
+
+
+    transform:translateY(-3px);
+
+
+
+    transition:.3s;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   MESSAGE HEADER
+
+========================================================= */
+
+
+
+.mindcare-message-header{
+
+
+
+    display:flex;
+
+
+
+    justify-content:space-between;
+
+
+
+    margin-bottom:10px;
+
+
+
+}
+
+
+
+
+
+.mindcare-message-header strong{
+
+
+
+    color:white;
+
+
+
+    font-size:15px;
+
+
+
+}
+
+
+
+
+
+.mindcare-message-header span{
+
+
+
+    color:#dbeafe;
+
+
+
+    font-size:12px;
+
+
+
+}
+
+
+
+
+
+.mindcare-ai-message p,
+
+.mindcare-user-message p{
+
+
+
+    line-height:1.8;
+
+
+
+    font-size:15px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   TYPING INDICATOR
+
+========================================================= */
+
+
+
+.typing{
+
+
+
+    width:90px;
+
+
+
+}
+
+
+
+
+
+.typing-dots{
+
+
+
+    display:flex;
+
+
+
+    gap:8px;
+
+
+
+}
+
+
+
+
+
+.typing-dots span{
+
+
+
+    width:10px;
+
+
+
+    height:10px;
+
+
+
+    border-radius:50%;
+
+
+
+    background:white;
+
+
+
+    animation:typing 1.2s infinite;
+
+
+
+}
+
+
+
+
+
+.typing-dots span:nth-child(2){
+
+
+
+    animation-delay:.2s;
+
+
+
+}
+
+
+
+
+
+.typing-dots span:nth-child(3){
+
+
+
+    animation-delay:.4s;
+
+
+
+}
+
+
+
+
+
+@keyframes typing{
+
+
+
+    0%{
+
+
+
+        transform:translateY(0);
+
+
+
+        opacity:.4;
+
+
+
+    }
+
+
+
+    50%{
+
+
+
+        transform:translateY(-8px);
+
+
+
+        opacity:1;
+
+
+
+    }
+
+
+
+    100%{
+
+
+
+        transform:translateY(0);
+
+
+
+        opacity:.4;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   MESSAGE ANIMATION
+
+========================================================= */
+
+
+
+@keyframes messageAppear{
+
+
+
+    from{
+
+
+
+        opacity:0;
+
+
+
+        transform:translateY(25px);
+
+
+
+    }
+
+
+
+    to{
+
+
+
+        opacity:1;
+
+
+
+        transform:translateY(0);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   INPUT AREA
+
+========================================================= */
+
+
+
+.mindcare-input-wrapper{
+
+
+
+    flex-shrink:0;
+
+
+
+}
+
+
+
+
+
+.mindcare-input-area{
+
+
+
+    flex-shrink:0;
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    gap:12px;
+
+
+
+    padding:15px 20px;
+
+
+
+    background:rgba(255,255,255,.04);
+
+
+
+    border-top:1px solid rgba(255,255,255,.08);
+
+
+
+}
+
+
+
+
+
+.mindcare-input-area input{
+
+
+
+    flex:1;
+
+
+
+    height:58px;
+
+
+
+    padding:0 22px;
+
+
+
+    border:none;
+
+
+
+    outline:none;
+
+
+
+    border-radius:35px;
+
+
+
+    color:white;
+
+
+
+    font-size:16px;
+
+
+
+    background:rgba(255,255,255,.08);
+
+
+
+    transition:.35s;
+
+
+
+}
+
+
+
+
+
+.mindcare-input-area input::placeholder{
+
+
+
+    color:#cbd5e1;
+
+
+
+}
+
+
+
+
+
+.mindcare-input-area input:focus{
+
+
+
+    border:1px solid #3b82f6;
+
+
+
+    box-shadow:
+
+
+
+    0 0 18px rgba(59,130,246,.35);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   ICON BUTTONS
+
+========================================================= */
+
+
+
+.mindcare-icon-button{
+
+
+
+    width:50px;
+
+
+
+    height:50px;
+
+
+
+    border:none;
+
+
+
+    cursor:pointer;
+
+
+
+    border-radius:50%;
+
+
+
+    color:white;
+
+
+
+    font-size:22px;
+
+
+
+    background:rgba(255,255,255,.08);
+
+
+
+    transition:.3s;
+
+
+
+}
+
+
+
+
+
+.mindcare-icon-button:hover{
+
+
+
+    background:#2563eb;
+
+
+
+    transform:translateY(-3px) scale(1.05);
+
+
+
+}
+
+
+
+
+
+.mindcare-icon-button:active{
+
+
+
+    transform:scale(.92);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   SEND BUTTON
+
+========================================================= */
+
+
+
+.mindcare-send-button{
+
+
+
+    height:58px;
+
+
+
+    padding:0 28px;
+
+
+
+    border:none;
+
+
+
+    cursor:pointer;
+
+
+
+    border-radius:35px;
+
+
+
+    color:white;
+
+
+
+    font-size:17px;
+
+
+
+    font-weight:600;
+
+
+
+    background:
+
+
+
+    linear-gradient(
+
+
+
+        135deg,
+
+
+
+        #2563eb,
+
+
+
+        #7c3aed
+
+
+
+    );
+
+
+
+    transition:.35s;
+
+
+
+}
+
+
+
+
+
+.mindcare-send-button:hover{
+
+
+
+    transform:translateY(-3px);
+
+
+
+    box-shadow:
+
+
+
+    0 12px 30px rgba(37,99,235,.35);
+
+
+
+}
+
+
+
+
+
+.mindcare-send-button:active{
+
+
+
+    transform:scale(.96);
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   INPUT DISCLAIMER
+
+========================================================= */
+
+
+
+.input-disclaimer{
+
+
+
+    padding:0 20px 12px;
+
+
+
+    text-align:center;
+
+
+
+    color:#94a3b8;
+
+
+
+    font-size:11px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   EMPTY CHAT
+
+========================================================= */
+
+
+
+.empty-chat{
+
+
+
+    flex:1;
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    justify-content:center;
+
+
+
+    align-items:center;
+
+
+
+    text-align:center;
+
+
+
+    color:white;
+
+
+
+}
+
+
+
+
+
+.empty-chat-glow{
+
+
+
+    width:120px;
+
+
+
+    height:120px;
+
+
+
+    border-radius:50%;
+
+
+
+    display:flex;
+
+
+
+    align-items:center;
+
+
+
+    justify-content:center;
+
+
+
+    background:
+
+
+
+    radial-gradient(
+
+
+
+        circle,
+
+
+
+        rgba(59,130,246,.30),
+
+
+
+        transparent 70%
+
+
+
+    );
+
+
+
+    animation:emptyGlow 4s infinite;
+
+
+
+}
+
+
+
+
+
+@keyframes emptyGlow{
+
+
+
+    50%{
+
+
+
+        transform:scale(1.08);
+
+
+
+        filter:drop-shadow(
+
+
+
+            0 0 25px
+
+
+
+            rgba(59,130,246,.65)
+
+
+
+        );
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+.empty-chat-icon{
+
+
+
+    font-size:60px;
+
+
+
+}
+
+
+
+
+
+.empty-chat h2{
+
+
+
+    margin-top:20px;
+
+
+
+    font-size:25px;
+
+
+
+}
+
+
+
+
+
+.empty-chat p{
+
+
+
+    margin-top:10px;
+
+
+
+    color:#cbd5e1;
+
+
+
+    line-height:1.8;
+
+
+
+}
+
+
+
+
+
+.empty-chat-hint{
+
+
+
+    margin-top:20px;
+
+
+
+    color:#93c5fd;
+
+
+
+    font-size:13px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   EMPTY HISTORY
+
+========================================================= */
+
+
+
+.empty-history{
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    justify-content:center;
+
+
+
+    align-items:center;
+
+
+
+    text-align:center;
+
+
+
+    padding:40px 10px;
+
+
+
+}
+
+
+
+
+
+.empty-history-icon{
+
+
+
+    font-size:45px;
+
+
+
+    margin-bottom:15px;
+
+
+
+}
+
+
+
+
+
+.empty-history p{
+
+
+
+    color:white;
+
+
+
+    font-size:14px;
+
+
+
+}
+
+
+
+
+
+.empty-history span{
+
+
+
+    color:#94a3b8;
+
+
+
+    font-size:11px;
+
+
+
+    margin-top:5px;
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   SESSION LOADING
+
+========================================================= */
+
+
+
+.session-loading{
+
+
+
+    display:flex;
+
+
+
+    flex-direction:column;
+
+
+
+    align-items:center;
+
+
+
+    justify-content:center;
+
+
+
+    padding:35px 10px;
+
+
+
+}
+
+
+
+
+
+.session-loading p{
+
+
+
+    margin-top:12px;
+
+
+
+    color:#cbd5e1;
+
+
+
+    font-size:12px;
+
+
+
+}
+
+
+
+
+
+.loading-spinner{
+
+
+
+    width:32px;
+
+
+
+    height:32px;
+
+
+
+    border:3px solid rgba(255,255,255,.15);
+
+
+
+    border-top:3px solid #3b82f6;
+
+
+
+    border-radius:50%;
+
+
+
+    animation:loadingSpin 1s linear infinite;
+
+
+
+}
+
+
+
+
+
+@keyframes loadingSpin{
+
+
+
+    to{
+
+
+
+        transform:rotate(360deg);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   FLOATING EFFECTS
+
+========================================================= */
+
+
+
+.mindcare-card,
+
+.mindcare-chat-area{
+
+
+
+    animation:fadeUp .8s ease;
+
+
+
+}
+
+
+
+
+
+@keyframes fadeUp{
+
+
+
+    from{
+
+
+
+        opacity:0;
+
+
+
+        transform:translateY(30px);
+
+
+
+    }
+
+
+
+    to{
+
+
+
+        opacity:1;
+
+
+
+        transform:translateY(0);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   PAGE ENTRANCE
+
+========================================================= */
+
+
+
+.mindcare-topbar{
+
+
+
+    animation:slideDown .8s ease;
+
+
+
+}
+
+
+
+
+
+@keyframes slideDown{
+
+
+
+    from{
+
+
+
+        opacity:0;
+
+
+
+        transform:translateY(-30px);
+
+
+
+    }
+
+
+
+    to{
+
+
+
+        opacity:1;
+
+
+
+        transform:translateY(0);
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+/* =========================================================
+
+   RESPONSIVE
+
+========================================================= */
+
+
+
+@media(max-width:1100px){
+
+
+
+    .mindcare-layout{
+
+
+
+        flex-direction:column;
+
+
+
+        overflow:auto;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-sidebar{
+
+
+
+        width:100%;
+
+
+
+        flex-direction:row;
+
+
+
+        overflow-x:auto;
+
+
+
+        padding-bottom:10px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-sidebar::-webkit-scrollbar{
+
+
+
+        display:none;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-card{
+
+
+
+        min-width:280px;
+
+
+
+    }
+
+
+
+
+
+    .conversation-card{
+
+
+
+        min-height:250px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+@media(max-width:768px){
+
+
+
+    .mindcare-topbar{
+
+
+
+        flex-direction:column;
+
+
+
+        justify-content:center;
+
+
+
+        gap:15px;
+
+
+
+        height:auto;
+
+
+
+        padding:20px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-brand h2{
+
+
+
+        font-size:22px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-profile{
+
+
+
+        width:100%;
+
+
+
+        justify-content:center;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-chat-header{
+
+
+
+        padding:20px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-chat-header h2{
+
+
+
+        font-size:22px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-new-chat{
+
+
+
+        padding:11px 18px;
+
+
+
+        font-size:13px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-ai-message,
+
+
+
+    .mindcare-user-message{
+
+
+
+        max-width:90%;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-chat-avatar{
+
+
+
+        width:42px;
+
+
+
+        height:42px;
+
+
+
+        font-size:20px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-input-area{
+
+
+
+        gap:10px;
+
+
+
+        padding:14px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-icon-button{
+
+
+
+        width:42px;
+
+
+
+        height:42px;
+
+
+
+        font-size:18px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-send-button{
+
+
+
+        padding:0 20px;
+
+
+
+    }
+
+
+
+}
+
+
+
+
+
+@media(max-width:480px){
+
+
+
+    .mindcare-profile{
+
+
+
+        display:none;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-brand p{
+
+
+
+        display:none;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-logo{
+
+
+
+        width:56px;
+
+
+
+        height:56px;
+
+
+
+        font-size:28px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-chat-header{
+
+
+
+        flex-direction:column;
+
+
+
+        gap:15px;
+
+
+
+        align-items:flex-start;
+
+
+
+        height:auto;
+
+
+
+        padding:20px;
+
+
+
+    }
+
+
+
+
+
+    .chat-header-actions{
+
+
+
+        width:100%;
+
+
+
+        justify-content:flex-end;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-new-chat{
+
+
+
+        width:100%;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-suggestions{
+
+
+
+        padding:15px;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-input-area{
+
+
+
+        flex-wrap:wrap;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-input-area input{
+
+
+
+        order:1;
+
+
+
+        width:100%;
+
+
+
+    }
+
+
+
+
+
+    .mindcare-input-wrapper{
+
+
+
+        padding-bottom:5px;
+
+
+
+    }
+
+
+
+}
