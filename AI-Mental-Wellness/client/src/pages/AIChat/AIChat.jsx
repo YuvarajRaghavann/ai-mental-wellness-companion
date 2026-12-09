@@ -1,3 +1,4 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 import "./AIChat.css";
 
 import {
@@ -177,7 +178,7 @@ function AIChat() {
       setLoading(true);
 
       const response = await axios.get(
-        `http://localhost:5000/api/conversations/${user.email}`
+        `${API_BASE_URL}/api/conversations/${user.email}`
       );
 
       setConversations(
@@ -249,7 +250,7 @@ function AIChat() {
       // ==================================================
 
       const response = await axios.post(
-        "http://localhost:5000/api/conversations",
+        `${API_BASE_URL}/api/conversations`,
         {
 
           userEmail: user?.email,
@@ -330,7 +331,7 @@ function AIChat() {
       setLoading(true);
 
       const response = await axios.get(
-        `http://localhost:5000/api/conversations/${conversationId}/messages`
+        `${API_BASE_URL}/api/conversations/${conversationId}/messages`
       );
 
       setChat(
@@ -391,7 +392,7 @@ function AIChat() {
 
         const newConversation =
           await axios.post(
-            "http://localhost:5000/api/conversations",
+            `${API_BASE_URL}/api/conversations`,
             {
 
               userEmail: user?.email,
@@ -481,7 +482,7 @@ function AIChat() {
       // ==================================================
 
       await axios.post(
-        "http://localhost:5000/api/conversations/message",
+        `${API_BASE_URL}/api/conversations/message`,
         {
 
           conversationId:
@@ -501,7 +502,7 @@ function AIChat() {
 
       const response =
         await axios.post(
-          "http://localhost:5000/api/emotion",
+          `${API_BASE_URL}/api/emotion`,
           {
 
             message: text,
@@ -552,7 +553,7 @@ function AIChat() {
       // ==================================================
 
       await axios.post(
-        "http://localhost:5000/api/conversations/message",
+        `${API_BASE_URL}/api/conversations/message`,
         {
 
           conversationId:
@@ -572,7 +573,7 @@ function AIChat() {
       // ==================================================
 
       await axios.put(
-        `http://localhost:5000/api/conversations/${conversationId}`,
+        `${API_BASE_URL}/api/conversations/${conversationId}`,
         {
 
           title:
@@ -850,7 +851,7 @@ function AIChat() {
     try {
 
       await axios.delete(
-        `http://localhost:5000/api/conversations/${conversationId}`
+        `${API_BASE_URL}/api/conversations/${conversationId}`
       );
 
 

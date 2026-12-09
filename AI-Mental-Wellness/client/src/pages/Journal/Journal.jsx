@@ -1,3 +1,4 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 import "./Journal.css";
 import { useState, useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
@@ -142,7 +143,7 @@ function Journal() {
 
             const response = await axios.get(
 
-                `http://localhost:5000/api/journals/user/${userId}`
+                `${API_BASE_URL}/api/journals/user/${userId}`
 
             );
 
@@ -183,7 +184,7 @@ function Journal() {
 
             const response = await axios.get(
 
-                `http://localhost:5000/api/journals/stats/${userId}`
+                `${API_BASE_URL}/api/journals/stats/${userId}`
 
             );
 
@@ -263,7 +264,7 @@ function Journal() {
 
             const response = await axios.post(
 
-                "http://localhost:5000/api/journals",
+                `${API_BASE_URL}/api/journals`,
 
                 {
 
@@ -391,7 +392,7 @@ function Journal() {
 
             await axios.delete(
 
-                `http://localhost:5000/api/journals/${id}`
+                `${API_BASE_URL}/api/journals/${id}`
 
             );
 

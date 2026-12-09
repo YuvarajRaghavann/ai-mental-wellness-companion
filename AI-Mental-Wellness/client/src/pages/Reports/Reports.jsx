@@ -1,3 +1,4 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 import "./Reports.css";
 import { useEffect, useRef, useState } from "react";
 import axios from "axios";
@@ -489,7 +490,7 @@ function Reports() {
 
       const response =
         await axios.get(
-          `http://localhost:5000/api/dashboard/${encodeURIComponent(
+          `${API_BASE_URL}/api/dashboard/${encodeURIComponent(
             userEmail
           )}`
         );

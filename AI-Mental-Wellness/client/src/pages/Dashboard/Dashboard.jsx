@@ -1,3 +1,4 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 import React, { useEffect, useState } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -8,7 +9,7 @@ import "./Dashboard.css";
 // BACKEND URL
 // =====================================================
 
-const API_URL = "http://localhost:5000";
+const API_URL = API_BASE_URL;
 
 
 // =====================================================

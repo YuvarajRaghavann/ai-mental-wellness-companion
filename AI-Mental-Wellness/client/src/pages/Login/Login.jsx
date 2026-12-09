@@ -1,3 +1,4 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 import React, { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -44,7 +45,7 @@ function Login() {
 
             const response = await axios.post(
 
-                "http://localhost:5000/api/auth/login",
+                `${API_BASE_URL}/api/auth/login`,
 
                 {
 

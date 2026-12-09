@@ -1,3 +1,4 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 import "./MoodTracker.css";
 import { useEffect, useState } from "react";
 import axios from "axios";
@@ -573,7 +574,7 @@ function MoodTracker() {
   const loadMoodHistory = async (userId) => {
     try {
       const response = await axios.get(
-        `http://localhost:5000/api/moods/${userId}`
+        `${API_BASE_URL}/api/moods/${userId}`
       );
 
       setMoodHistory(response.data);
@@ -803,7 +804,7 @@ function MoodTracker() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/moods",
+        `${API_BASE_URL}/api/moods`,
         moodData
       );
 

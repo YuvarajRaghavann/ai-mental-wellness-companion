@@ -1,3 +1,4 @@
+const API_BASE_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 import React, { useState } from "react";
 
 import {
@@ -18,7 +19,7 @@ function ForgotPassword() {
 
     const API_URL =
 
-        "http://localhost:5000/api/auth";
+        `${API_BASE_URL}/api/auth`;
 
 
     // =====================================================
