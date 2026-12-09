@@ -1751,51 +1751,36 @@ app.use(
 // START SERVER
 // =====================================================
 
-const PORT =
+const PORT = process.env.PORT || 5000;
 
-    process.env.PORT || 5000;
+// Start server only in local environment
+if (!process.env.VERCEL) {
 
-
-app.listen(
-
-    PORT,
-
-    () => {
+    app.listen(PORT, () => {
 
         console.log(
-
             `🚀 Server Running on Port ${PORT}`
-
         );
 
-
         console.log(
-
             `🔐 Auth API: http://localhost:${PORT}/api/auth`
-
         );
 
-
         console.log(
-
             `📊 Dashboard API: http://localhost:${PORT}/api/dashboard/:userEmail`
-
         );
 
-
         console.log(
-
             `📖 Journal API: http://localhost:${PORT}/api/journals`
-
         );
-
 
         console.log(
-
             `💬 Conversation API: http://localhost:${PORT}/api/conversations`
-
         );
 
-    }
+    });
 
-);
+}
+
+// Export Express application for Vercel
+export default app;
