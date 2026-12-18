@@ -1,6 +1,6 @@
 # AI Mental Wellness Companion: Frontend
 
-**Authors:** Yuvaraj R and Kathirvel.
+**Authors:** Yuvaraj R and Kathirivel S.
 
 This is the main React and Vite frontend. From this directory, run `npm ci` and `npm run dev`. Start the Express backend separately on port 5000 for API-backed features.
 

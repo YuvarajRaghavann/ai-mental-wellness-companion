@@ -1,6 +1,6 @@
 # AI Mental Wellness Companion: Backend
 
-**Authors:** Yuvaraj R and Kathirvel.
+**Authors:** Yuvaraj R and Kathirivel S.
 
 This Express API uses MongoDB. Copy `.env.example` to `.env` and set a development database URI. Mail credentials are needed only when testing email features. Keep `.env` out of version control.
 

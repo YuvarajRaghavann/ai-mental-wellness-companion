@@ -5,7 +5,9 @@ A student-built wellness app with an emotion-aware chat assistant, a journal, mo
 ## Authors
 
 - **Yuvaraj R**
-- **Kathirvel**
+- **Kathirivel S**
+
+See [Contributors](CONTRIBUTORS.md) for project credits.
 
 ## Repository layout
 
